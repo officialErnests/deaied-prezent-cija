@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://b3fp3k4id081j"]
+
+[ext_resource type="Script" uid="uid://2phhsrmkmu3q" path="res://scripts/spawner.gd" id="1_2bop2"]
+
+[node name="Spawner" type="Node3D"]
+script = ExtResource("1_2bop2")
+terry = null
